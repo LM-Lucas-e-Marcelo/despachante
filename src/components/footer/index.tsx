@@ -76,7 +76,7 @@ export function Footer() {
           </a>
           <p className="flex items-center gap-4">
             <FaRegClock className="shrink-0 text-secondary-500" size={23} />
-            Segunda à Sexta-feira, das 08h às 18h
+            Segunda à Sexta-feira, das 08h30 às 18h
           </p>
         </section>
       </div>
